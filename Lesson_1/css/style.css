@@ -1,0 +1,23 @@
+#one {
+    color: green;
+}
+
+.one {
+    color: blue;
+}
+
+div {
+    /*color: #ff1493;
+    color: rgb(255, 20, 147, .87);
+    color: rgb(255, 20, 147);*/
+    color: rgb(255, 20, 147) !important;
+}
+/* 0123456789abcdef */
+/* 0 - 255 */
+/* селектор tag div */
+/* селектор class one, four */
+/* selector id one2 */
+
+div {
+    color: darkgreen;
+}

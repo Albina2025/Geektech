@@ -1,0 +1,15 @@
+.menu {
+    height: 90px;
+    background: #43806c;
+}
+
+.home {
+    height: calc(100vh - 90px);
+    background: #DDDBCE url('../images/header.jpg') no-repeat center;
+    background-size: cover;
+}
+
+.container {
+    width: 1200px;
+    margin: 0 auto;
+}
